@@ -361,9 +361,6 @@ function App() {
               {p.featured && <Star size={14} fill="currentColor" />}
               {cat(p)}
             </small>
-            <small>
-              {p.verified ? t("تم الفحص", "Checked") : t("مدرج", "Listed")}
-            </small>
           </div>
           <h3>
             {p.logo ? <img src={p.logo} width="24" alt="" /> : <Icon />}

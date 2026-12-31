@@ -309,14 +309,54 @@ select {
 .cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 40px 24px;
+  --x-gap: 36px;
+  --y-gap: 48px;
+  --rule: color-mix(in srgb, var(--line) 87%, var(--ink));
+  gap: var(--y-gap) var(--x-gap);
 }
 article {
+  position: relative;
   display: flex;
   flex-direction: column;
   min-width: 0;
   animation: arrive 0.24s ease-out;
   overflow-wrap: anywhere;
+}
+/* Center rules in the gutters, leaving the outside edges open. */
+.cards article::before,
+.cards article::after {
+  position: absolute;
+  pointer-events: none;
+}
+.rows article + article::before,
+.cards:not(.rows) article::before {
+  content: "";
+  inset-inline: 0;
+  top: calc(var(--y-gap) / -2);
+  height: 3px;
+  background:
+    linear-gradient(var(--paint), var(--paint)) left center / 32px 3px no-repeat,
+    linear-gradient(var(--rule), var(--rule)) center / 100% 1px no-repeat;
+}
+[dir="rtl"] .cards article::before {
+  background-position: right center, center;
+}
+.cards:not(.rows) article::after {
+  inset-block: 6px;
+  inset-inline-start: calc(var(--x-gap) / -2);
+  width: 1px;
+  background: var(--rule);
+}
+.cards:not(.rows) article:first-child::before {
+  content: none;
+}
+@media (width > 1120px) {
+  .cards:not(.rows) article:nth-child(-n+3)::before { content: none; }
+  .cards:not(.rows) article:not(:nth-child(3n+1))::after { content: ""; }
+}
+@media (700px < width <= 1120px) {
+  .cards:not(.rows) article:nth-child(2)::before { content: none; }
+  .cards:not(.rows) article:nth-child(even)::after { content: ""; }
 }
 @keyframes arrive {
   from {
@@ -420,14 +460,13 @@ button.primary:hover,
 }
 .rows {
   grid-template-columns: 1fr;
-  gap: 18px;
+  --y-gap: 40px;
 }
 .rows article {
   flex-direction: row;
   gap: 24px;
   align-items: center;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 18px;
+
 }
 .rows .shot {
   width: 30%;
@@ -445,6 +484,9 @@ button.primary:hover,
 #news button {
   width: 100%;
   padding: 15px 0;
+}
+#news button + button {
+  border-top: 1px solid var(--line);
 }
 #news h2 {
   margin-bottom: 16px;
@@ -615,7 +657,7 @@ output,
     gap: 2px;
   }
   .cards {
-    column-gap: 15px;
+    --x-gap: 22px;
   }
   .filters {
     gap: 5px;
@@ -709,7 +751,7 @@ output,
     grid-template-columns: 1fr;
   }
   .cards {
-    gap: 28px;
+    --y-gap: 36px;
   }
   .rows article {
     gap: 10px;
@@ -718,9 +760,6 @@ output,
   .rows .shot {
     width: 26%;
     aspect-ratio: 1;
-  }
-  .rows .body small + small {
-    display: none;
   }
   .rows .buttons {
     gap: 0;
