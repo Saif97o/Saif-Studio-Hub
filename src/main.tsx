@@ -38,7 +38,7 @@ import discovered from "../data/discovered.json";
 import { merge } from "./catalog";
 import { home, type Project, type Catalog } from "./model";
 import "./style.css";
-const Editor = lazy(() => import("./Editor"));
+const Editor = import.meta.env.DEV ? lazy(() => import("./Editor")) : null;
 const icons: Record<string, typeof Printer> = {
   "sticker-size": Sticker,
   "PrintLayout-Pro": Printer,
@@ -113,7 +113,7 @@ function App() {
     [preview],
   );
   const active = projects.find((p) => route === "#p/" + p.id);
-  const editor = route === "#editor";
+  const editor = import.meta.env.DEV && route === "#editor";
   const D = t("rtl", "ltr"),
     Arrow = en ? ArrowRight : ArrowLeft;
   useEffect(() => {
@@ -421,7 +421,7 @@ function App() {
   );
   return (
     <>
-      {editor ? (
+      {Editor && editor ? (
         <Suspense fallback={<p>…</p>}>
           <Editor
             t={t}
@@ -438,7 +438,7 @@ function App() {
         </Suspense>
       ) : (
         <div hidden={!!active}>
-          {preview && (
+          {import.meta.env.DEV && preview && (
             <div className="notice">
               {t("معاينة محلية", "Local preview")}
               <a href="#editor">{t("العودة للمحرر", "Return to editor")}</a>
@@ -684,7 +684,7 @@ function App() {
                 {t("تثبيت", "Install")}
               </button>
             )}
-            <a href="#editor">{t("المحرر المحلي", "Local editor")}</a>
+            {import.meta.env.DEV && <a href="#editor">{t("المحرر المحلي", "Local editor")}</a>}
           </footer>
         </div>
       )}

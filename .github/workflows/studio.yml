@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 0,12 * * *'
+    - cron: '17 0 * * 0'
   workflow_dispatch:
 permissions: {}
 concurrency:
@@ -11,7 +11,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
-    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    if: >-
+      ${{ github.ref == 'refs/heads/main' && github.event_name != 'push'
+          && github.actor_id == '65555604' && github.triggering_actor == 'Saif97o' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -35,7 +37,9 @@ jobs:
   build:
     needs: sync
     if: >-
-      ${{ !cancelled() && github.ref == 'refs/heads/main' && (needs.sync.result == 'success' || needs.sync.result == 'skipped') }}
+      ${{ !cancelled() && github.ref == 'refs/heads/main'
+          && github.actor_id == '65555604' && github.triggering_actor == 'Saif97o'
+          && (needs.sync.result == 'success' || github.event_name == 'push') }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -50,12 +54,17 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test && npm run lint && npm run build
+      - name: Keep editor out of the public site
+        run: |
+          if grep -rE 'ssh[.]localEditor|#editor|Editor-[[:alnum:]_-]+[.]js' dist --include='*.js' --include='*.html'; then
+            exit 1
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   deploy:
     needs: build
-    if: ${{ !cancelled() && needs.build.result == 'success' }}
+    if: ${{ !cancelled() && needs.build.result == 'success' && github.actor_id == '65555604' && github.triggering_actor == 'Saif97o' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write
