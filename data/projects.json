@@ -1,0 +1,250 @@
+{
+  "projects": [
+    {
+      "id": "sticker-size",
+      "nameAr": "حاسبة الملصقات",
+      "nameEn": "StickerSize",
+      "categoryAr": "الطباعة",
+      "categoryEn": "Print",
+      "descriptionAr": "احسب عدد الملصقات في الورقة وقارن اتجاهات القص.",
+      "descriptionEn": "Fit more labels per sheet and compare cutting layouts.",
+      "featuresAr": [
+        "توزيع تلقائي",
+        "تصدير SVG"
+      ],
+      "featuresEn": [
+        "Auto layout",
+        "SVG export"
+      ],
+      "technologies": [
+        "JavaScript",
+        "SVG",
+        "HTML"
+      ],
+      "keywords": "ستيكر ستيكرات ملصق حساب قص stickers labels calculator",
+      "color": "#ff7140",
+      "logo": "",
+      "cover": "images/sticker-size.webp",
+      "url": "https://saif97o.github.io/sticker-size/",
+      "repo": "https://github.com/Saif97o/sticker-size",
+      "featured": true,
+      "order": 0,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-31",
+      "added": "2026-08-29",
+      "embed": true
+    },
+    {
+      "id": "PrintLayout-Pro",
+      "nameAr": "توزيع التصاميم",
+      "nameEn": "PrintLayout Pro",
+      "categoryAr": "الطباعة",
+      "categoryEn": "Print",
+      "descriptionAr": "كرّر تصميمك ورقّم النسخ قبل إرسال الورقة للطابعة.",
+      "descriptionEn": "Arrange artwork and number each copy before printing.",
+      "featuresAr": [
+        "ترقيم متسلسل",
+        "مقاسات مخصصة"
+      ],
+      "featuresEn": [
+        "Serial numbering",
+        "Custom sizes"
+      ],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "keywords": "مطبعة تصميم تكرار paper sheet numbering",
+      "color": "#50bab0",
+      "logo": "",
+      "cover": "images/PrintLayout-Pro.webp",
+      "url": "https://saif97o.github.io/PrintLayout-Pro/",
+      "repo": "https://github.com/Saif97o/PrintLayout-Pro",
+      "featured": true,
+      "order": 1,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-24",
+      "added": "2026-12-23",
+      "embed": true
+    },
+    {
+      "id": "Invoice-Studio",
+      "nameAr": "استوديو الفواتير",
+      "nameEn": "Invoice Studio",
+      "categoryAr": "الأعمال",
+      "categoryEn": "Business",
+      "descriptionAr": "أضف المنتجات واحسب الإجمالي واحتفظ بنسخة من الفاتورة.",
+      "descriptionEn": "Itemize a sale, calculate totals and keep a backup.",
+      "featuresAr": [
+        "حفظ محلي",
+        "طباعة A4"
+      ],
+      "featuresEn": [
+        "Local storage",
+        "A4 printing"
+      ],
+      "technologies": [
+        "JavaScript",
+        "Vite",
+        "CSS"
+      ],
+      "keywords": "فاتورة حساب مبيعات invoice sales",
+      "color": "#9581e6",
+      "logo": "",
+      "cover": "images/Invoice-Studio.webp",
+      "url": "https://saif97o.github.io/Invoice-Studio/",
+      "repo": "https://github.com/Saif97o/Invoice-Studio",
+      "featured": true,
+      "order": 2,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-31",
+      "added": "2026-12-31",
+      "embed": true
+    },
+    {
+      "id": "Baynana",
+      "nameAr": "بيننا",
+      "nameEn": "Baynana",
+      "categoryAr": "البطاقات",
+      "categoryEn": "Cards",
+      "descriptionAr": "اجمع مدينتين وصورتين وإهداءً على بطاقة واحدة.",
+      "descriptionEn": "Turn two cities, photos and a message into a keepsake.",
+      "featuresAr": [
+        "خرائط المدن",
+        "تنزيل PDF وPNG"
+      ],
+      "featuresEn": [
+        "City maps",
+        "PDF and PNG"
+      ],
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "keywords": "تصميم خريطة حب صور بطاقة wedding maps",
+      "color": "#ee748d",
+      "logo": "",
+      "cover": "images/Baynana.webp",
+      "url": "https://saif97o.github.io/Baynana/",
+      "repo": "https://github.com/Saif97o/Baynana",
+      "featured": false,
+      "order": 3,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-23",
+      "added": "2026-12-21",
+      "embed": true
+    },
+    {
+      "id": "warqa",
+      "nameAr": "ورقة",
+      "nameEn": "Warqa",
+      "categoryAr": "المستندات",
+      "categoryEn": "Documents",
+      "descriptionAr": "قصّ وجهي المستمسك ورتّبهما على ورقة بالحجم الفعلي.",
+      "descriptionEn": "Crop and arrange ID documents at their actual size.",
+      "featuresAr": [
+        "اقتصاص",
+        "تصدير Word"
+      ],
+      "featuresEn": [
+        "Cropping",
+        "Word export"
+      ],
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Vite"
+      ],
+      "keywords": "بطاقة هوية صور مستمسكات قص id document photo",
+      "color": "#86a7f9",
+      "logo": "",
+      "cover": "images/warqa.webp",
+      "url": "https://saif97o.github.io/warqa/",
+      "repo": "https://github.com/Saif97o/warqa",
+      "featured": false,
+      "order": 4,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-28",
+      "added": "2026-12-28",
+      "embed": true
+    },
+    {
+      "id": "PrintMargin-Pro",
+      "nameAr": "حاسبة البادئة",
+      "nameEn": "PrintMargin Pro",
+      "categoryAr": "الحاسبات",
+      "categoryEn": "Calculators",
+      "descriptionAr": "احسب الهامش اللازم لتوسيط الطبعة بدقة.",
+      "descriptionEn": "Find the offset needed to center a print.",
+      "featuresAr": [
+        "تبديل الوحدات",
+        "نسخ النتيجة"
+      ],
+      "featuresEn": [
+        "Unit conversion",
+        "Copy result"
+      ],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "keywords": "قياسات هوامش حاسبة calculator cm mm inch",
+      "color": "#e6bb37",
+      "logo": "",
+      "cover": "images/PrintMargin-Pro.webp",
+      "url": "https://saif97o.github.io/PrintMargin-Pro/",
+      "repo": "https://github.com/Saif97o/PrintMargin-Pro",
+      "featured": false,
+      "order": 5,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-24",
+      "added": "2026-12-23",
+      "embed": true
+    },
+    {
+      "id": "Saif-Studio",
+      "nameAr": "استوديو الطباعة",
+      "nameEn": "Saif Studio",
+      "categoryAr": "المنصات",
+      "categoryEn": "Platforms",
+      "descriptionAr": "افتح مساحة الطباعة الأصلية وبدّل بين أدواتها الست.",
+      "descriptionEn": "Switch between six tools in the original print workspace.",
+      "featuresAr": [
+        "نماذج الطباعة",
+        "معاينة قابلة للتدوير"
+      ],
+      "featuresEn": [
+        "Print samples",
+        "Rotating preview"
+      ],
+      "technologies": [
+        "JavaScript",
+        "SVG",
+        "CSS"
+      ],
+      "keywords": "تجميع ادوات tools hub printing",
+      "color": "#ff9357",
+      "logo": "",
+      "cover": "images/Saif-Studio.webp",
+      "url": "https://saif97o.github.io/Saif-Studio/",
+      "repo": "https://github.com/Saif97o/Saif-Studio",
+      "featured": false,
+      "order": 6,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-31",
+      "added": "2026-12-31",
+      "embed": true
+    }
+  ],
+  "removed": []
+}
