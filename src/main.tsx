@@ -362,8 +362,7 @@ function App() {
               {cat(p)}
             </small>
             <small>
-              {p.verified ? t("تم الفحص", "Checked") : t("مدرج", "Listed")} ·{" "}
-              <bdi>{p.verified || p.updated}</bdi>
+              {p.verified ? t("تم الفحص", "Checked") : t("مدرج", "Listed")}
             </small>
           </div>
           <h3>
@@ -646,7 +645,6 @@ function App() {
                         onClick={() => info(p)}
                       >
                         <b>{title(p)}</b>
-                        <time>{k === "added" ? p.added : p.updated}</time>
                         <ArrowUpRight />
                       </button>
                     ))}
@@ -712,9 +710,6 @@ function App() {
               {(en ? selected.featuresEn : selected.featuresAr).join(" · ")}
             </p>
             <small dir="ltr">{selected.technologies.join(" / ")}</small>
-            <p>
-              {t("آخر تحديث", "Updated")} <bdi>{selected.updated}</bdi>
-            </p>
             <div className="buttons">
               <button className="primary" onClick={() => open(selected)}>
                 {openText}
