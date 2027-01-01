@@ -28,7 +28,6 @@ import {
   Layers,
   ExternalLink,
   Info,
-  RefreshCw,
   Download,
   Code2,
 } from "lucide-react";
@@ -91,7 +90,6 @@ function App() {
     [selected, select] = useState<Project | null>(null),
     [viewImage, image] = useState(false);
   const [connected, connect] = useState(navigator.onLine),
-    [update, offer] = useState<ServiceWorker | null>(null),
     [install, promptInstall] = useState<
       (Event & { prompt: () => Promise<void> }) | null
     >(null);
@@ -150,28 +148,44 @@ function App() {
     window.addEventListener("keydown", onKey);
     window.addEventListener("online", onNet);
     window.addEventListener("offline", onNet);
-    if (import.meta.env.PROD && "serviceWorker" in navigator)
-      navigator.serviceWorker
-        .register("./sw.js")
-        .then((reg) => {
-          if (reg.waiting) offer(reg.waiting);
-          reg.onupdatefound = () => {
-            const worker = reg.installing;
-            if (worker)
-              worker.onstatechange = () => {
-                if (
-                  worker.state === "installed" &&
-                  navigator.serviceWorker.controller
-                )
-                  offer(worker);
-              };
-          };
-        })
-        .catch(() =>
-          notify(
-            t("التخزين دون اتصال غير متاح", "Offline storage unavailable"),
-          ),
-        );
+    if (!import.meta.env.PROD) return;
+    const sw = navigator.serviceWorker;
+    if (sw) {
+      sw.register("./sw.js", { updateViaCache: "none" }).catch(() =>
+        notify(t("التخزين دون اتصال غير متاح", "Offline storage unavailable")),
+      );
+    }
+    // An installed app may resume without a navigation. Never discard a tool session.
+    let checking = false;
+    const check = async () => {
+      if (checking || document.hidden || !navigator.onLine || document.querySelector("iframe")) return;
+      checking = true;
+      try {
+        const res = await fetch("./index.html", {cache:"no-store"});
+        if (!res.ok) return;
+        const html = await res.text();
+        const module = 'script[type="module"][src]';
+        const current = document.querySelector(module)?.getAttribute("src");
+        const next = new DOMParser().parseFromString(html, "text/html")
+          .querySelector(module)?.getAttribute("src");
+        if (current && next && current !== next && !document.hidden && !document.querySelector("iframe")) {
+          location.reload();
+        }
+      } catch {
+        // Stay on the last usable shell during connectivity changes.
+      } finally {
+        checking = false;
+      }
+    };
+    const resume = (e: PageTransitionEvent) => { if (e.persisted) void check(); };
+    window.addEventListener("pageshow", resume);
+    window.addEventListener("online", check);
+    document.addEventListener("visibilitychange", check);
+    return () => {
+      window.removeEventListener("pageshow", resume);
+      window.removeEventListener("online", check);
+      document.removeEventListener("visibilitychange", check);
+    };
   }, []);
   useEffect(() => {
     const id = setTimeout(() => notify(""), 3200);
@@ -798,22 +812,6 @@ function App() {
         ))}
       </div>
       {toast && <output>{toast}</output>}
-      {update && (
-        <button
-          className="update"
-          onClick={() => {
-            navigator.serviceWorker.oncontrollerchange = () =>
-              location.reload();
-            update.postMessage("activate");
-          }}
-        >
-          <RefreshCw />
-          {t(
-            "تحديث متاح • احفظ عملك ثم حدّث",
-            "Update available • save work, then reload",
-          )}
-        </button>
-      )}
     </>
   );
 }
