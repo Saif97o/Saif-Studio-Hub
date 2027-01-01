@@ -19,7 +19,8 @@
       "technologies": [
         "JavaScript",
         "SVG",
-        "HTML"
+        "HTML",
+        "CSS"
       ],
       "keywords": "ستيكر ستيكرات ملصق حساب قص stickers labels calculator",
       "color": "#ff7140",
@@ -89,7 +90,9 @@
       "technologies": [
         "JavaScript",
         "Vite",
-        "CSS"
+        "CSS",
+        "HTML",
+        "TypeScript"
       ],
       "keywords": "فاتورة حساب مبيعات invoice sales",
       "color": "#9581e6",
@@ -159,7 +162,10 @@
       "technologies": [
         "TypeScript",
         "React",
-        "Vite"
+        "Vite",
+        "CSS",
+        "JavaScript",
+        "HTML"
       ],
       "keywords": "بطاقة هوية صور مستمسكات قص id document photo",
       "color": "#86a7f9",
@@ -229,7 +235,8 @@
       "technologies": [
         "JavaScript",
         "SVG",
-        "CSS"
+        "CSS",
+        "HTML"
       ],
       "keywords": "تجميع ادوات tools hub printing",
       "color": "#ff9357",
@@ -239,7 +246,7 @@
       "repo": "https://github.com/Saif97o/Saif-Studio",
       "featured": false,
       "order": 6,
-      "visible": true,
+      "visible": false,
       "status": "live",
       "updated": "2026-12-31",
       "added": "2026-12-31",
