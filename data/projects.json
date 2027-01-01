@@ -72,78 +72,6 @@
       "embed": true
     },
     {
-      "id": "Invoice-Studio",
-      "nameAr": "استوديو الفواتير",
-      "nameEn": "Invoice Studio",
-      "categoryAr": "الأعمال",
-      "categoryEn": "Business",
-      "descriptionAr": "أضف المنتجات واحسب الإجمالي واحتفظ بنسخة من الفاتورة.",
-      "descriptionEn": "Itemize a sale, calculate totals and keep a backup.",
-      "featuresAr": [
-        "حفظ محلي",
-        "طباعة A4"
-      ],
-      "featuresEn": [
-        "Local storage",
-        "A4 printing"
-      ],
-      "technologies": [
-        "JavaScript",
-        "Vite",
-        "CSS",
-        "HTML",
-        "TypeScript"
-      ],
-      "keywords": "فاتورة حساب مبيعات invoice sales",
-      "color": "#9581e6",
-      "logo": "",
-      "cover": "images/Invoice-Studio.webp",
-      "url": "https://saif97o.github.io/Invoice-Studio/",
-      "repo": "https://github.com/Saif97o/Invoice-Studio",
-      "featured": true,
-      "order": 2,
-      "visible": true,
-      "status": "live",
-      "updated": "2026-12-31",
-      "added": "2026-12-31",
-      "embed": true
-    },
-    {
-      "id": "Baynana",
-      "nameAr": "بيننا",
-      "nameEn": "Baynana",
-      "categoryAr": "البطاقات",
-      "categoryEn": "Cards",
-      "descriptionAr": "اجمع مدينتين وصورتين وإهداءً على بطاقة واحدة.",
-      "descriptionEn": "Turn two cities, photos and a message into a keepsake.",
-      "featuresAr": [
-        "خرائط المدن",
-        "تنزيل PDF وPNG"
-      ],
-      "featuresEn": [
-        "City maps",
-        "PDF and PNG"
-      ],
-      "technologies": [
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "keywords": "تصميم خريطة حب صور بطاقة wedding maps",
-      "color": "#ee748d",
-      "logo": "",
-      "cover": "images/Baynana.webp",
-      "url": "https://saif97o.github.io/Baynana/",
-      "repo": "https://github.com/Saif97o/Baynana",
-      "featured": false,
-      "order": 3,
-      "visible": true,
-      "status": "live",
-      "updated": "2026-12-23",
-      "added": "2026-12-21",
-      "embed": true
-    },
-    {
       "id": "warqa",
       "nameAr": "ورقة",
       "nameEn": "Warqa",
@@ -174,7 +102,7 @@
       "url": "https://saif97o.github.io/warqa/",
       "repo": "https://github.com/Saif97o/warqa",
       "featured": false,
-      "order": 4,
+      "order": 2,
       "visible": true,
       "status": "live",
       "updated": "2026-12-28",
@@ -209,11 +137,83 @@
       "url": "https://saif97o.github.io/PrintMargin-Pro/",
       "repo": "https://github.com/Saif97o/PrintMargin-Pro",
       "featured": false,
-      "order": 5,
+      "order": 3,
       "visible": true,
       "status": "live",
       "updated": "2026-12-24",
       "added": "2026-12-23",
+      "embed": true
+    },
+    {
+      "id": "Baynana",
+      "nameAr": "بيننا",
+      "nameEn": "Baynana",
+      "categoryAr": "البطاقات",
+      "categoryEn": "Cards",
+      "descriptionAr": "اجمع مدينتين وصورتين وإهداءً على بطاقة واحدة.",
+      "descriptionEn": "Turn two cities, photos and a message into a keepsake.",
+      "featuresAr": [
+        "خرائط المدن",
+        "تنزيل PDF وPNG"
+      ],
+      "featuresEn": [
+        "City maps",
+        "PDF and PNG"
+      ],
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "keywords": "تصميم خريطة حب صور بطاقة wedding maps",
+      "color": "#ee748d",
+      "logo": "",
+      "cover": "images/Baynana.webp",
+      "url": "https://saif97o.github.io/Baynana/",
+      "repo": "https://github.com/Saif97o/Baynana",
+      "featured": false,
+      "order": 4,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-23",
+      "added": "2026-12-21",
+      "embed": true
+    },
+    {
+      "id": "Invoice-Studio",
+      "nameAr": "استوديو الفواتير",
+      "nameEn": "Invoice Studio",
+      "categoryAr": "الأعمال",
+      "categoryEn": "Business",
+      "descriptionAr": "أضف المنتجات واحسب الإجمالي واحتفظ بنسخة من الفاتورة.",
+      "descriptionEn": "Itemize a sale, calculate totals and keep a backup.",
+      "featuresAr": [
+        "حفظ محلي",
+        "طباعة A4"
+      ],
+      "featuresEn": [
+        "Local storage",
+        "A4 printing"
+      ],
+      "technologies": [
+        "JavaScript",
+        "Vite",
+        "CSS",
+        "HTML",
+        "TypeScript"
+      ],
+      "keywords": "فاتورة حساب مبيعات invoice sales",
+      "color": "#9581e6",
+      "logo": "",
+      "cover": "images/Invoice-Studio.webp",
+      "url": "https://saif97o.github.io/Invoice-Studio/",
+      "repo": "https://github.com/Saif97o/Invoice-Studio",
+      "featured": true,
+      "order": 5,
+      "visible": true,
+      "status": "live",
+      "updated": "2026-12-31",
+      "added": "2026-12-31",
       "embed": true
     },
     {
@@ -246,7 +246,7 @@
       "repo": "https://github.com/Saif97o/Saif-Studio",
       "featured": false,
       "order": 6,
-      "visible": false,
+      "visible": true,
       "status": "live",
       "updated": "2026-12-31",
       "added": "2026-12-31",
