@@ -1,19 +1,21 @@
-[![Saif Studio • Digital tools by Saif S. Seead](public/cover.jpg)](https://saif97o.github.io/Saif-Studio-Hub/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="press/night.svg">
+  <img src="press/day.svg" width="100%" alt="Saif Studio Hub · مكتبة أدوات المطبعة">
+</picture>
+
+<p dir="rtl"><strong>ابحث عن أداة باسم المهمة واحفظ أدواتك المفضلة على جهازك.</strong></p>
+
+Search by task, preview tools and save favourites in a bilingual catalogue.
 
 <p align="center">
-<a href="https://saif97o.github.io/Saif-Studio-Hub/"><img height="44" alt="Open Saif Studio" src="https://img.shields.io/badge/Open_Saif_Studio-2146db?style=for-the-badge"></a>
+  <a href="https://saif97o.github.io/Saif-Studio-Hub/"><img src="press/action.svg" width="360" alt="تصفّح الأدوات · Browse tools"></a>
 </p>
 
-<p align="center">
-<a href="https://github.com/Saif97o/Saif-Studio-Hub/actions/workflows/studio.yml"><img alt="Studio workflow" src="https://github.com/Saif97o/Saif-Studio-Hub/actions/workflows/studio.yml/badge.svg"></a>
-<img src="https://img.shields.io/badge/React-19-151923" alt="React 19">
-<img src="https://img.shields.io/badge/TypeScript-6-2146db" alt="TypeScript 6">
-<img src="https://img.shields.io/badge/Vite-8-141923" alt="Vite 8">
-</p>
+<p align="center"><code>React · TypeScript · Vite</code></p>
 
 <div dir="rtl">
 
-## [استوديو سيف | افتح مكتبة المشاريع](https://saif97o.github.io/Saif-Studio-Hub/)
+## اختيار الأداة
 
 ابحث باسم المهمة بالعربية أو الإنجليزية. جرّب «فاتورة» أو «قص» أو «ورقة»، واضغط Enter لفتح النتيجة الأولى. احفظ أدواتك بالقلب وبدّل بين الشبكة والقائمة. تعرض أيقونة العين صورة الواجهة الفعلية، وتفتح أيقونة المعلومات المميزات والتقنيات ورابط المستودع.
 
@@ -78,4 +80,4 @@ Arabic typography uses [Alexandria](public/Alexandria.txt). English typography u
 
 ---
 
-<img src="public/mark.svg" width="26" alt="Saif Studio"> Designed &amp; Developed by Saif S. Seead · [GitHub](https://github.com/Saif97o)
+<p align="center"><sub>Designed &amp; Developed by Saif S. Seead &nbsp; · &nbsp; GitHub: @saifiv</sub></p>
